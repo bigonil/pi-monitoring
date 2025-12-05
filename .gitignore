@@ -1,0 +1,29 @@
+## General
+# Environment files
+.env
+*.env
+
+## Docker Compose
+# Ignore local/override compose definitions, keep the main one tracked
+docker-compose.override.yml
+docker-compose.local.yml
+docker-compose.dev.yml
+docker-compose.test.yml
+docker-compose.prod.yml
+# Catch-all for other custom compose variants
+docker-compose.*.yml
+!docker-compose.yml
+
+## YAML configs
+# Ignore all YAML configs by default, then allow the tracked ones
+*.yml
+*.yaml
+!prometheus.yml
+!docker-compose.yml
+
+## OS/Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
